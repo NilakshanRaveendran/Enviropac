@@ -1,0 +1,27 @@
+.leaf {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: var(--hm);
+  border-radius: var(--rm) 4px;
+  background: var(--lime-soft);
+}
+
+.img {
+  object-fit: cover;
+}
+
+@media (min-width: 640px) and (max-width: 959.98px) {
+  .leaf {
+    height: calc(var(--hm) * 1.4);
+  }
+}
+
+@media (min-width: 960px) {
+  .leaf {
+    max-width: var(--w);
+    height: auto;
+    aspect-ratio: var(--ratio);
+    border-radius: min(var(--r), 13.9vw) 4px;
+  }
+}

@@ -1,0 +1,61 @@
+.field {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.field :is(input, select, textarea) {
+  width: 100%;
+  height: 56px;
+  padding: 0 18px;
+  border: 1.5px solid var(--line-input);
+  border-radius: 4px;
+  background-color: var(--white);
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.field textarea {
+  display: block;
+  height: 140px;
+  min-height: 100px;
+  padding-block: 14px;
+  resize: vertical;
+}
+
+.field ::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.field .select {
+  padding-right: 48px;
+  appearance: none;
+  background-image: url("../assets/select.svg");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  cursor: pointer;
+}
+
+.field .select:has(option[value=""]:checked) {
+  color: var(--text-muted);
+}
+
+.field :is(input, select, textarea):hover {
+  border-color: var(--green-action);
+}
+
+.field :is(input, select, textarea):focus {
+  border-color: var(--green-action);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--lime);
+}
+
+.field [aria-invalid] {
+  border-color: var(--error);
+}
+
+.error {
+  color: var(--error);
+}

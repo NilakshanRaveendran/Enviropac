@@ -1,0 +1,579 @@
+/* ---------- Hero ---------- */
+.hero {
+  padding: 0 16px 56px;
+}
+
+.headline {
+  display: grid;
+  justify-items: center;
+  gap: 22px;
+  padding-block: 56px;
+  text-align: center;
+}
+
+.title {
+  color: var(--green-deep);
+  font: 600 44px/1.04 var(--display);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  padding-top: 10px;
+}
+
+.cards {
+  display: grid;
+  gap: 12px;
+  max-width: 1376px;
+  margin-inline: auto;
+}
+
+.card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+  padding: 28px 26px;
+  overflow: hidden;
+  border-radius: 48px 4px;
+}
+
+.card > img {
+  z-index: -2;
+  object-fit: cover;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.who {
+  justify-content: flex-end;
+}
+
+.who::before {
+  background: linear-gradient(#072a1e00, #072a1e0d 45%, #072a1eeb);
+}
+
+.pack {
+  justify-content: space-between;
+  gap: 32px;
+  background: var(--green-deeper);
+}
+
+.pack h2 {
+  max-width: 250px;
+}
+
+.pack ul {
+  padding: 8px 18px;
+  border-radius: 20px 4px;
+  background: var(--white);
+  color: var(--text);
+}
+
+.pack li + li {
+  border-top: 1px solid var(--line);
+}
+
+.pack a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 13px;
+  transition: color 0.2s;
+}
+
+.pack a img {
+  transition: transform 0.35s var(--ease);
+}
+
+.pack a:hover {
+  color: var(--green-action);
+}
+
+.pack a:hover img {
+  transform: translate(3px, -3px);
+}
+
+.pack a:focus-visible {
+  outline-color: var(--green-action);
+}
+
+.made {
+  align-items: center;
+  justify-content: center;
+}
+
+.made::before {
+  background: linear-gradient(#072a1e0d, #072a1e8c);
+}
+
+.order {
+  gap: 20px;
+}
+
+.order::before {
+  background: linear-gradient(#072a1e, #072a1ef5 42%, #072a1e40 75%, #072a1e1a);
+}
+
+.order ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.order li {
+  padding: 8px 14px;
+  border-radius: 10px 3px;
+  background: var(--line-dark);
+}
+
+@media (max-width: 639.98px) {
+  .title br {
+    display: none;
+  }
+
+  .made {
+    min-height: 300px;
+  }
+}
+
+@media (min-width: 640px) {
+  .hero {
+    padding-inline: 32px;
+  }
+
+  .title {
+    font-size: clamp(56px, 8vw, 80px);
+    line-height: 1.02;
+  }
+
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card {
+    min-height: 520px;
+  }
+}
+
+@media (min-width: 960px) {
+  .hero {
+    padding-bottom: 72px;
+  }
+
+  .headline {
+    gap: 28px;
+    padding-block: 96px 88px;
+  }
+}
+
+@media (min-width: 1160px) {
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ---------- Section headings ---------- */
+.heading {
+  display: grid;
+  justify-items: start;
+  gap: 20px;
+}
+
+.heading > :first-child {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 960px) {
+  .heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+  }
+}
+
+/* ---------- EnviroPac in short ---------- */
+.short {
+  display: grid;
+  gap: 36px;
+  padding-block: 64px 56px;
+}
+
+.shortPhoto {
+  position: relative;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 72px 4px;
+}
+
+.shortPhoto img {
+  object-fit: cover;
+}
+
+.shortCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.shortCopy > :first-child {
+  display: grid;
+  gap: 20px;
+}
+
+.statement {
+  font: 300 26px/1.3 var(--display);
+  letter-spacing: -0.01em;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.facts li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  min-height: 200px;
+  padding: 18px 15px;
+  border: 1px solid var(--line);
+}
+
+.facts li:nth-child(2) {
+  background: var(--lime-soft);
+}
+
+.facts li:nth-child(4) .number {
+  color: var(--green-action);
+}
+
+.facts li > div {
+  display: grid;
+  gap: 4px;
+}
+
+.number {
+  font: 300 54px/1 var(--display);
+  letter-spacing: -0.03em;
+}
+
+.madeFor,
+.madeFor ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.madeFor > p {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .shortPhoto {
+    height: 520px;
+  }
+
+  .statement {
+    font-size: 30px;
+  }
+
+  .facts li {
+    min-height: 222px;
+    padding: 23px 23px 21px;
+  }
+
+  .number {
+    font-size: 76px;
+  }
+}
+
+@media (min-width: 1160px) {
+  .short {
+    grid-template-columns: 560fr 604fr;
+    gap: 64px 36px;
+    padding-block: 120px 72px;
+  }
+
+  .shortPhoto {
+    height: auto;
+    min-height: 640px;
+    border-radius: 96px 4px;
+  }
+
+  .madeFor {
+    grid-column: 1 / -1;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .madeFor > p {
+    width: auto;
+  }
+
+  .madeFor ul {
+    flex: 0 1 87%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+}
+
+/* ---------- Product ranges ---------- */
+.ranges {
+  display: grid;
+  gap: 40px;
+  padding-block: 72px;
+}
+
+.rangeGrid {
+  display: grid;
+  gap: 52px 24px;
+}
+
+.rangeGrid > li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.rangeName {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.rangeText {
+  flex: 1;
+}
+
+.rangeItems {
+  width: 100%;
+}
+
+.rangeItems li {
+  padding-block: 11px;
+  border-top: 1px solid var(--line);
+}
+
+@media (min-width: 640px) {
+  .rangeGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 960px) {
+  .ranges {
+    gap: 60px;
+    padding-block: 120px 128px;
+  }
+
+  .rangeGrid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 60px;
+  }
+}
+
+/* ---------- How it is made ---------- */
+.how {
+  display: grid;
+  gap: 36px;
+  padding-block: 72px;
+}
+
+.steps {
+  display: grid;
+  gap: 36px 24px;
+}
+
+.steps li {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+
+.steps p {
+  max-width: 360px;
+}
+
+.stepArt {
+  display: grid;
+  place-items: center;
+  height: 250px;
+  overflow: hidden;
+  /* Pauses the drawing while it is off screen */
+  content-visibility: auto;
+  border-radius: 48px 4px;
+  background: var(--lime-soft);
+}
+
+@media (min-width: 960px) {
+  .how {
+    gap: 48px;
+    padding-block: 120px 128px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Custom orders ---------- */
+.custom {
+  position: relative;
+  isolation: isolate;
+  padding-block: 64px;
+}
+
+.customPhoto {
+  z-index: -2;
+  object-fit: cover;
+}
+
+.custom::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: #072a1e80;
+}
+
+.customCard {
+  display: grid;
+  overflow: hidden;
+  background: var(--green-deeper);
+  border-radius: 56px 4px;
+}
+
+.customCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 44px 24px 36px;
+  background: var(--white);
+}
+
+.customCopy > div {
+  display: grid;
+  gap: 22px;
+}
+
+.spec {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--green-deeper);
+}
+
+.spec dl {
+  padding: 16px 24px 0;
+}
+
+.spec dl > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 57px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.spec dd {
+  text-align: right;
+}
+
+.strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px 16px 24px;
+  background: var(--lime);
+  color: var(--green-deeper);
+}
+
+@media (min-width: 960px) {
+  .custom {
+    padding-block: 120px;
+  }
+
+  .customCopy {
+    padding: 52px 64px 48px 52px;
+  }
+
+  .spec dl {
+    padding: 28px 36px 0;
+  }
+
+  .strip {
+    padding-left: 36px;
+  }
+}
+
+@media (min-width: 1160px) {
+  .customCard {
+    grid-template-columns: 640fr 560fr;
+    min-height: 480px;
+    border-radius: 72px 4px;
+  }
+}
+
+/* ---------- Lower-waste options ---------- */
+.waste {
+  background: var(--lime-soft);
+}
+
+.wasteInner {
+  display: grid;
+  gap: 40px;
+  padding-block: 72px;
+}
+
+.waste :is(h2, h3) {
+  color: var(--green-deep);
+}
+
+.materials {
+  display: grid;
+  gap: 32px 40px;
+}
+
+.materials li {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--emerald);
+}
+
+@media (min-width: 960px) {
+  .wasteInner {
+    gap: 56px;
+    padding-block: 112px 120px;
+  }
+
+  .materials {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

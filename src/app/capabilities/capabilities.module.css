@@ -1,0 +1,112 @@
+.extrusion,
+.split {
+  display: grid;
+  gap: 20px;
+  padding-block: 56px;
+}
+
+.copy {
+  display: grid;
+  align-content: center;
+  gap: 20px;
+}
+
+.figure {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  margin: 0;
+}
+
+.credit {
+  font-size: 12px;
+}
+
+.credit a {
+  text-decoration: underline;
+}
+
+@media (min-width: 960px) {
+  .extrusion {
+    grid-template-columns: 760fr 416fr;
+    gap: clamp(36px, 5vw, 72px);
+    padding-block: 112px 96px;
+  }
+
+  .extrusion .copy {
+    gap: 26px;
+  }
+
+  .split {
+    grid-template-columns: 580fr 588fr;
+    align-items: center;
+    gap: clamp(40px, 5.55vw, 80px);
+    padding-block: 88px;
+  }
+
+  .split:has(.right) {
+    grid-template-columns: 588fr 580fr;
+  }
+
+  .right {
+    order: 1;
+  }
+
+  .copy {
+    gap: 22px;
+  }
+
+  .pair {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+}
+
+.orders,
+.steps {
+  display: grid;
+  gap: 28px;
+}
+
+.orders {
+  padding-block: 64px;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 20px;
+}
+
+.steps li > div {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+}
+
+@media (min-width: 960px) {
+  .orders {
+    gap: 56px;
+    padding-block: 112px 120px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+
+  .steps li {
+    display: block;
+  }
+
+  .steps li > div {
+    gap: 14px;
+    margin-top: 14px;
+  }
+
+  .stepTitle {
+    font-size: clamp(22px, 1.95vw, 28px);
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+  }
+}

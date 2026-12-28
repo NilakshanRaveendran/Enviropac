@@ -1,0 +1,89 @@
+.story {
+  display: grid;
+  gap: 28px;
+  padding-block: 64px 28px;
+}
+
+.text {
+  display: grid;
+  gap: 20px;
+}
+
+.storyLead {
+  color: var(--text-muted);
+}
+
+.facts {
+  display: grid;
+  gap: 18px;
+  padding-bottom: 64px;
+}
+
+.facts > div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.values,
+.valueGrid {
+  display: grid;
+  gap: 32px;
+}
+
+.values {
+  padding-block: 64px;
+}
+
+.valueGrid > div {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+@media (min-width: 960px) {
+  .story {
+    grid-template-columns: 520fr 632fr;
+    gap: clamp(48px, 6.67vw, 96px);
+    padding-block: 120px 104px;
+  }
+
+  .storyLead {
+    color: var(--text);
+    font-size: 21px;
+    line-height: 1.5;
+  }
+
+  .facts {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding-bottom: 120px;
+  }
+
+  .facts > div {
+    gap: 8px;
+    padding-top: 8px;
+  }
+
+  .value {
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+  }
+
+  .values {
+    gap: 56px;
+    padding-block: 112px 120px;
+  }
+
+  .valueGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 56px;
+  }
+
+  .valueGrid > div {
+    gap: 16px;
+  }
+}

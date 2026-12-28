@@ -1,0 +1,16 @@
+.frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 384 / 250;
+  overflow: hidden;
+  border-radius: 56px 4px;
+}
+
+.frame > span {
+  position: absolute;
+}
+
+.frame img {
+  object-fit: cover;
+}

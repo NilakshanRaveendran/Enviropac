@@ -1,0 +1,21 @@
+.list {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+}
+
+.list li {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+:global(.on-dark) .list li {
+  border-color: var(--line-dark);
+}
+
+:global(.on-dark) .list h3 {
+  color: var(--lime);
+}

@@ -1,0 +1,100 @@
+.materials {
+  display: grid;
+  gap: 20px;
+  padding-block: 64px;
+}
+
+.cards {
+  display: grid;
+  gap: 20px;
+}
+
+.card,
+.card dl {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card {
+  padding: 32px 28px 36px;
+  border-radius: 56px 4px;
+  background: var(--mist);
+}
+
+.dark {
+  background: var(--green-deep);
+}
+
+.card dl > div {
+  display: grid;
+  gap: 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.dark dl > div {
+  border-color: var(--line-dark);
+}
+
+.card dt {
+  color: var(--green-action);
+  font: 600 21px/1.3 var(--display);
+}
+
+.dark dt {
+  color: var(--lime);
+}
+
+@media (min-width: 960px) {
+  .materials {
+    gap: 52px;
+    padding-block: 112px;
+  }
+
+  .title {
+    max-width: 620px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .card,
+  .card dl {
+    gap: 20px;
+  }
+
+  .card {
+    padding: 44px 36px 48px;
+    border-radius: 72px 4px;
+  }
+
+  .card dl > div {
+    gap: 4px;
+    padding-top: 20px;
+  }
+
+  .card dt {
+    font: 600 15px/1.4 var(--body);
+  }
+}
+
+.plant {
+  display: grid;
+  gap: 48px;
+  padding-block: 112px;
+}
+
+.plantGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.plantGrid > div {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}

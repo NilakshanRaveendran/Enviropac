@@ -1,0 +1,39 @@
+.inner {
+  display: grid;
+  gap: 20px;
+  padding-block: 44px 52px;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+@media (min-width: 960px) {
+  .inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 56px;
+    padding-block: var(--pt) var(--pb);
+  }
+
+  .copy {
+    flex: 0 1 auto;
+    gap: 24px;
+  }
+
+  .inner > :nth-child(2) {
+    flex: 0 1 45%;
+  }
+
+  .title {
+    max-width: var(--title-w);
+  }
+
+  .lead {
+    max-width: var(--lead-w);
+  }
+}

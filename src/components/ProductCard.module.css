@@ -1,0 +1,21 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.panel {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 290px;
+  overflow: hidden;
+  border-radius: 56px 4px;
+  background: var(--lime-soft);
+}
+
+.photo {
+  object-fit: cover;
+}

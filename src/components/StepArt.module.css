@@ -1,0 +1,243 @@
+/* Film speed is about 18 drawing units a second in all three drawings. */
+.art {
+  max-width: 100%;
+  height: auto;
+}
+
+.extra {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .extra {
+    display: inline;
+  }
+
+  .spin {
+    animation: spin linear infinite;
+  }
+
+  .flow {
+    stroke-dasharray: 5 13;
+    animation: flow 1s linear infinite;
+  }
+
+  /* Extrude */
+  .breathe {
+    transform-origin: 102px 182px;
+    animation: breathe 3.6s ease-in-out infinite;
+  }
+
+  .heat {
+    animation: heat 1.8s ease-in-out infinite alternate;
+  }
+
+  .screw {
+    animation: screw 1.2s linear infinite;
+  }
+
+  .pellet {
+    animation: pellet 1.5s ease-in infinite;
+  }
+
+  /* Print */
+  .strip {
+    animation: strip 0.8s linear infinite;
+  }
+
+  /* Convert: one seal, cut and sheet every 1.6s, three sheets a round */
+  .press {
+    animation: press 1.6s infinite;
+  }
+
+  .knife {
+    animation: knife 1.6s infinite;
+  }
+
+  .sheetA {
+    --from: -55px;
+    animation: sheet-a 4.8s infinite;
+  }
+
+  .sheetB {
+    --from: -46px;
+    animation: sheet-b 4.8s infinite;
+  }
+
+  .sheetC {
+    --from: -37px;
+    animation: sheet-c 4.8s infinite;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+
+@keyframes breathe {
+  50% {
+    transform: scaleX(1.035);
+  }
+}
+
+@keyframes heat {
+  to {
+    opacity: 0.55;
+  }
+}
+
+@keyframes screw {
+  to {
+    transform: translateX(8.55px);
+  }
+}
+
+@keyframes pellet {
+  from {
+    opacity: 0;
+    transform: translateY(-34px);
+  }
+
+  20%,
+  85% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+    transform: none;
+  }
+}
+
+@keyframes strip {
+  to {
+    transform: translateX(14.62px);
+  }
+}
+
+@keyframes press {
+  0%,
+  30%,
+  70%,
+  100% {
+    transform: translateY(-9px);
+    animation-timing-function: ease-in;
+  }
+
+  42%,
+  54% {
+    transform: none;
+    animation-timing-function: ease-out;
+  }
+}
+
+@keyframes knife {
+  0%,
+  46%,
+  78%,
+  100% {
+    transform: translateY(-8px);
+    animation-timing-function: ease-in;
+  }
+
+  60% {
+    transform: none;
+    animation-timing-function: ease-out;
+  }
+}
+
+/* Each round starts by sliding the last three sheets away. */
+@keyframes sheet-a {
+  0% {
+    transform: none;
+  }
+
+  8% {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+
+  9%,
+  20% {
+    opacity: 0;
+    transform: translate(-6px, var(--from));
+  }
+
+  21% {
+    opacity: 1;
+    transform: translate(-6px, var(--from));
+    animation-timing-function: ease-in;
+  }
+
+  29%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes sheet-b {
+  0% {
+    transform: none;
+  }
+
+  8% {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+
+  9%,
+  53% {
+    opacity: 0;
+    transform: translate(-6px, var(--from));
+  }
+
+  54% {
+    opacity: 1;
+    transform: translate(-6px, var(--from));
+    animation-timing-function: ease-in;
+  }
+
+  62%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes sheet-c {
+  0% {
+    transform: none;
+  }
+
+  8% {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+
+  9%,
+  86% {
+    opacity: 0;
+    transform: translate(-6px, var(--from));
+  }
+
+  87% {
+    opacity: 1;
+    transform: translate(-6px, var(--from));
+    animation-timing-function: ease-in;
+  }
+
+  95%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}

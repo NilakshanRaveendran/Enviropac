@@ -1,0 +1,89 @@
+.link {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 14px 4px;
+  white-space: nowrap;
+  transition: background-color 0.25s;
+}
+
+.arrow {
+  flex: none;
+  transition: transform 0.35s var(--ease);
+}
+
+.link:hover .arrow {
+  transform: translate(3px, -3px);
+}
+
+.small {
+  padding: 9px 12px 9px 14px;
+  font: 600 15px/1.4 var(--body);
+}
+
+.medium,
+.large {
+  font: 600 17px/1.2 var(--display);
+}
+
+.medium {
+  padding: 14px 18px 14px 20px;
+  border-radius: 12px 4px;
+}
+
+.large {
+  padding: 17px 24px 17px 26px;
+}
+
+.primary {
+  background: var(--emerald);
+  color: var(--green-deeper);
+}
+
+.primary:hover {
+  background: #4bc584;
+}
+
+.outline,
+.white {
+  background: var(--white);
+  color: var(--green-deep);
+}
+
+.outline {
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.outline:hover,
+.white:hover {
+  background: var(--mist);
+}
+
+.soft {
+  background: var(--lime-soft);
+  color: var(--green-action);
+}
+
+.soft:hover {
+  background: #cfe6b8;
+}
+
+.deep,
+.deeper {
+  color: var(--white);
+}
+
+.deep {
+  background: var(--green-deep);
+}
+
+.deeper {
+  background: var(--green-deeper);
+}
+
+.deep:hover,
+.deeper:hover {
+  background: var(--green-action);
+}

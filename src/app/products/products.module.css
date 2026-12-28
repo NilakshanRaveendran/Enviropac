@@ -1,0 +1,122 @@
+.ranges {
+  display: grid;
+  gap: 56px;
+  padding-block: 64px;
+}
+
+.range {
+  display: grid;
+  gap: 18px;
+  scroll-margin-top: 24px;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.list {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+}
+
+.list li {
+  display: grid;
+  gap: 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 959.98px) {
+  .list h3 {
+    color: var(--green-action);
+  }
+}
+
+@media (min-width: 960px) {
+  .ranges {
+    gap: 0;
+    padding-block: 56px 72px;
+  }
+
+  .range {
+    grid-template-columns: 560fr 600fr;
+    align-items: center;
+    gap: clamp(40px, 6.11vw, 88px);
+    padding-block: 64px;
+    scroll-margin-top: 0;
+  }
+
+  .range:nth-child(even) {
+    grid-template-columns: 600fr 560fr;
+  }
+
+  .range:nth-child(even) .copy {
+    order: -1;
+  }
+
+  .copy {
+    gap: 20px;
+  }
+
+  .list {
+    gap: 0;
+  }
+
+  .list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-block: 16px;
+  }
+
+  .list li p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
+
+.guide {
+  display: grid;
+  gap: 40px;
+  padding-block: 104px 112px;
+}
+
+.table {
+  overflow: hidden;
+  border-radius: 40px 4px;
+  background: var(--white);
+}
+
+.table table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table thead {
+  background: var(--green-deep);
+  color: var(--white);
+}
+
+.table :is(th, td) {
+  width: 28.8%;
+  padding: 20px 12px 20px 24px;
+}
+
+.table :is(th, td):last-child {
+  width: auto;
+}
+
+/* Covers hairline gaps between header cells at fractional widths */
+.table thead th:not(:last-child) {
+  box-shadow: 1px 0 var(--green-deep);
+}
+
+.table tbody tr + tr {
+  border-top: 1px solid var(--line);
+}

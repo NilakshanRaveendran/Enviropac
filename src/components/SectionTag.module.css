@@ -1,0 +1,15 @@
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.mark {
+  flex: none;
+  width: 24px;
+  height: 18.26px;
+  mask-size: 100% 100%;
+}

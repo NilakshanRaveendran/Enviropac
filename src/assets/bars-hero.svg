@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="525" height="325" viewBox="0 0 525 325" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Motif/Speed bars" clip-path="url(#clip0_0_2098)">
+<path id="Vector" d="M75 80C105 30 152.5 0 212.5 0H525L511.25 80H75Z" fill="#B9DB97"/>
+<path id="Vector_2" d="M47.5 122.5H503.75L490 202.5H33.75L47.5 122.5Z" fill="#B9DB97"/>
+<path id="Vector_3" d="M13.75 245H412.5C375 297.5 327.5 325 267.5 325H0L13.75 245Z" fill="#B9DB97"/>
+</g>
+<defs>
+<clipPath id="clip0_0_2098">
+<rect width="525" height="325" fill="white"/>
+</clipPath>
+</defs>
+</svg>
