@@ -22,12 +22,18 @@ function useScrollReveal() {
       { rootMargin: "0px 0px -10% 0px", threshold: 0.08 },
     );
 
-    const scan = (root: ParentNode) =>
+    const scan = (root: ParentNode) => {
+      // Nothing animates in behind the intro video, not even late additions.
+      if ("intro" in document.documentElement.dataset) return;
       root
         .querySelectorAll("[data-reveal]:not([data-shown])")
         .forEach((el) => io.observe(el));
+    };
 
-    scan(document);
+    // After the intro video the first scan waits for its signal.
+    const start = () => scan(document);
+    window.addEventListener("intro:done", start, { once: true });
+    start();
 
     // Pick up content added by client-side navigation.
     const mo = new MutationObserver((records) => {
@@ -39,6 +45,7 @@ function useScrollReveal() {
     mo.observe(document.body, { childList: true, subtree: true });
 
     return () => {
+      window.removeEventListener("intro:done", start);
       io.disconnect();
       mo.disconnect();
     };
