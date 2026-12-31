@@ -64,6 +64,7 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+html[data-intro],
 html:has(dialog[open]) {
   overflow: hidden;
 }
